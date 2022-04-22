@@ -4,9 +4,9 @@
   "license": "BSD",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --base-href '/report_builder/' --proxy-config proxy.conf.json --host 0.0.0.0",
-    "build": "ng build",
-    "build-prod": "ng build --prod --output-hashing none",
+    "start": "node init && ng serve --base-href '/report_builder/' --proxy-config proxy.conf.json --host 0.0.0.0",
+    "build": "node init && ng build",
+    "build-prod": "node init && ng build --prod --output-hashing none",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
